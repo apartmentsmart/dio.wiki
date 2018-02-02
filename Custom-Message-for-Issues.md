@@ -4,7 +4,7 @@ This somewhat hacky method to customize email message for different advocacy iss
 
 ### User form
 
-In the angular/html code in the `www/partials/message-form.html` file, beginning around line 77, there are angular ng-switch directives for the email subject and message respectively. Add 2 more ng-switch-when div elements for the custom subject and message displayed to users completing the contact congress form. 
+In the angular/html code in the `www/partials/message-form.html` file, around lines 56 and 77, there are angular ng-switch directives for the email subject and message respectively. Add 2 more ng-switch-when div elements for the custom subject and message displayed to users completing the contact congress form. 
 
 ### Email message content
 
