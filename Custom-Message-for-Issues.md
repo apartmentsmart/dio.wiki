@@ -1,6 +1,6 @@
-### Somewhat hacky method to customize email message based on Advocacy issue
+## How to customize email message content for different advocacy issues 
 
-We do a switch based on the aho url to show a different email message on the dio form users complete, with the same message text
+This somewhat hacky method to customize email message for different advocacy issues utilizes a switch based on the aho url to customize email message text in 2 places: the contact congress form users complete and the actual text content submitted to congress members' online forms.
 
 ### User form
 
