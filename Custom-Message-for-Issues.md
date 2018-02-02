@@ -1,6 +1,6 @@
 ## How to customize email message content for different advocacy issues 
 
-This somewhat hacky method to customize email message for different advocacy issues utilizes a switch and if statement based on the aho url to customize email message text in 2 places: the contact congress form users complete and the actual text content submitted to congress members' online forms.
+This somewhat hacky method to customize email message for different advocacy issues utilizes switch and if statements based on the aho url to customize email message text in 2 places: the contact congress form users complete and the actual text content submitted to congress members' online forms.
 
 ### User form
 
