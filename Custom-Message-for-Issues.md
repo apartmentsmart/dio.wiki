@@ -8,7 +8,7 @@ In the angular/html code in the `www/partials/message-form.html` file, around li
 
 ### Email message content
 
-In the js code in the `www/js/helpers/message-form.js` file, beginning around line 99, there is a js anonymous function assigned to makeMessageInfo. "if" conditionals test the aho url and return the subject and message content. Add another if block for the subject and message content for the new issue.
+In the js code in the `www/js/helpers/message-form.js` file, beginning around line 99, there is a js anonymous function assigned to makeMessageInfo. "if" conditionals test the aho url and return the subject and message content. Add another "if" block for the subject and message content for the new issue.
 
 There is at least one custom issue message, so please use that as a model for adding more custom messages.
 
