@@ -12,6 +12,6 @@ In the js code in the `www/js/helpers/message-form.js` file, beginning around li
 
 There is at least one custom issue message, so please use that as a model for adding more custom messages.
 
-### Thanks message content (trying a static page here instead for Active Campaign)
+### Thanks message content (trying a static page here instead for Active Campaign - see (commit)[https://github.com/apartmentsmart/dio/commit/a353cfdb2dd90bc9da1425e2002daa553cd9e284])
 
 In the angular/html code in the `www/partials/thanks.html` file, beginning around line 5, there is an angular ng-switch directive for the "thanks" message viewed by users after submitting a message to their congress members. Add a new ng-switch-when div element for each issue for which you wish to diplay a custom thanks message.
